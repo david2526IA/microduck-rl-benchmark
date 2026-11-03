@@ -56,6 +56,10 @@ Current status: protocol and validation tooling are implemented and CI-tested. N
 
 Read [`SPEC.md`](SPEC.md), [`ARCHITECTURE.md`](ARCHITECTURE.md), [`LIMITATIONS.md`](LIMITATIONS.md) and the [phase-0 audit](docs/PHASE_0_AUDIT.md) before producing or interpreting metrics.
 
+## Training on another computer
+
+Use the [remote-training handoff](docs/TRAINING_ON_ANOTHER_PC.md) as the entry point for the projects in this portfolio that actually train policies or models. It distinguishes ready-to-run training code from future training work, and never starts a long job merely because a repository was cloned.
+
 ## License
 
 MIT © 2026 David. See [LICENSE](LICENSE).
