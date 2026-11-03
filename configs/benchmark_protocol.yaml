@@ -1,0 +1,22 @@
+protocol_version: 1
+evaluation:
+  episodes_per_seed: 30
+  seeds: [11, 22, 33]
+  execution: simulation_only
+tasks:
+  balance_recovery:
+    description: Recover from controlled perturbations and remain upright.
+  tug_of_war:
+    description: Self-play pulling task with an explicit stalemate outcome.
+conditions: [nominal, domain_randomized]
+required_fields:
+  - task
+  - condition
+  - seed
+  - source_commit
+  - command
+  - evidence
+  - evaluated_episodes
+  - success_rate
+  - fall_rate
+
