@@ -64,3 +64,4 @@ Use the [remote-training handoff](docs/TRAINING_ON_ANOTHER_PC.md) as the entry p
 
 MIT © 2026 David. See [LICENSE](LICENSE).
 
+**Autor** [David (@david2526IA)](https://github.com/david2526IA)
